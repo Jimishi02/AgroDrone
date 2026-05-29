@@ -1,0 +1,162 @@
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f3f3f3;
+}
+.header{
+  background: #001F33;
+  color: rgb(235, 241, 237);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  }
+.logo{
+  text-align: center;
+}
+
+.logo span{
+  color:#00ff88;
+}
+
+nav a{
+  margin:0 15px;
+  text-decoration:none;
+  color:white;
+}
+
+nav .active{
+  color:#00ff88;
+}
+ 
+.nav ul{
+  list-style: none;
+ 
+}
+.nav li{
+   display: inline-block;
+}
+
+/* GRID */
+.contenedor{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+  padding:20px;
+}
+
+/* SECCIÓN */
+.historia{
+    width: 100%;
+    padding: 60px 80px;
+}
+
+/* CONTENEDOR */
+.contenedor{
+    max-width: 1400px;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+
+    flex-wrap: wrap;
+}
+
+/* IMAGEN */
+.imagen{
+    flex: 1;
+    min-width: 320px;
+}
+
+.imagen img{
+    width: 100%;
+    border-radius: 30px;
+    display: block;
+}
+
+/* CONTENIDO */
+.contenido{
+    flex: 1;
+    min-width: 320px;
+}
+
+/* TEXTO PEQUEÑO */
+.contenido h4{
+    color: #1d2d35;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* TITULO */
+.contenido h1{
+    color: #00a651;
+    font-size: 55px;
+    line-height: 1.2;
+    margin-bottom: 30px;
+}
+
+/* PARRAFOS */
+.contenido p{
+    color: #555;
+    font-size: 20px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+
+/* HOVER */
+.boton:hover{
+    background: #008c44;
+    transform: translateY(-5px);
+}
+
+
+
+/* RESPONSIVE */
+@media(max-width: 1100px){
+
+    .contenedor{
+        flex-direction: column;
+    }
+
+    .contenido{
+        text-align: center;
+    }
+
+    .contenido h1{
+        font-size: 40px;
+    }
+
+    .contenido p{
+        font-size: 18px;
+    }
+
+}
+
+/* CELULAR */
+@media(max-width: 600px){
+
+    .historia{
+        padding: 40px 20px;
+    }
+
+    .contenido h1{
+        font-size: 32px;
+    }
+
+    .boton{
+        width: 100%;
+        text-align: center;
+        font-size: 18px;
+    }
+
+}

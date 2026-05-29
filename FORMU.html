@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de Registro</title>
+    <link rel="stylesheet" href="Stily.css">
+</head>
+<body>
+
+     <header class="header">
+        <div class="logo">
+            <span class="agro">AGRO</span><span class="drone">DRONE</span>
+            <p>IMPORT</p>
+        </div>
+
+        <nav class="nav">
+            <ul>
+                <li><a href="index.html" class="active">Inicio</a></li>
+                <li><a href="pro2.html">Artículos</a></li>
+                <li><a href="index no.html">Conocenos</a></li>
+                <li><a href="#">Disarmamentación</a></li>
+                <li><a href="FORMU.html">Compra</a></li>
+            </ul>
+        </nav>
+
+        <div class="search">
+            🔍
+        </div>
+    </header>
+
+<div class="container">
+    <h2>Formulario de Registro</h2>
+
+    <form>
+
+        <!-- Información Personal -->
+        <div class="section">
+            <h3>1. Información Personal</h3>
+
+            <label>Nombre completo</label>
+            <input type="text" required>
+
+            <label>Dirección</label>
+            <input type="text" placeholder="Calle, número, colonia, CP, ciudad y estado" required>
+
+            <label>Correo electrónico</label>
+            <input type="email" required>
+
+            <label>Teléfono</label>
+            <input type="tel" required>
+        </div>
+
+        <!-- Verificación SIN INE -->
+        <div class="section">
+            <h3>2. Verificación de Datos</h3>
+
+            <label>Fecha de nacimiento</label>
+            <input type="date" required>
+        </div>
+
+        <!-- Pago -->
+        <div class="section">
+            <h3>3. Pago</h3>
+
+            <label>Método de pago</label>
+            <select required>
+                <option value="">Selecciona una opción</option>
+                <option>Tarjeta de crédito/débito</option>
+                <option>OXXO</option>
+                <option>Transferencia bancaria</option>
+            </select>
+        </div>
+
+      
+
+        <button type="submit">Registrarse</button>
+
+    </form>
+</div>
+
+</body>
+</html>

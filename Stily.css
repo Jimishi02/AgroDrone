@@ -1,0 +1,253 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #001F33;
+    padding: 15px 40px;
+}
+
+/* Logo */
+.logo {
+    color: white;
+    font-weight: bold;
+}
+
+.logo .agro {
+    color: white;
+}
+
+.logo .drone {
+    color: #00ff88;
+}
+
+.logo p {
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+/* Navegación */
+.nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #ccc;
+    font-size: 14px;
+    transition: 0.3s;
+    position: relative;
+}
+
+/* Hover efecto */
+.nav a:hover {
+    color: #00ff88;
+}
+
+/* Link activo */
+.nav a.active {
+    color: #00ff88;
+}
+
+.nav a.active::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background-color: #00ff88;
+    bottom: -5px;
+    left: 0;
+}
+
+/* Icono búsqueda */
+.search {
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+/* FONDO GENERAL */
+.form-register {
+    width: 400px;
+    background: #24303c;
+    padding: 30px;
+    margin: auto;
+    margin-top: 100px;
+    border-radius: 4px;
+    font-family: 'calibri';
+    color: #1F49E0;
+    box-shadow: 7px 13px 37px #000;
+}
+/* CONTENEDOR */
+.contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* TARJETA */
+.card {
+  width:800px;
+  height: 260px;
+  perspective: 1000px;
+}
+
+/* EFECTO INTERNO */
+.inner {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+/* EFECTO FLIP */
+.card:hover .inner {
+  transform: rotateY(180deg);
+}
+
+/* CARAS */
+.front,
+.back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  backface-visibility: hidden;
+  overflow: hidden;
+}
+
+/* FRENTE */
+.front {
+  background: #112d3f;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+.front img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.front h3 {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+/* PARTE TRASERA */
+.back {
+  background: #00ff88;
+  color: black;
+  transform: rotateY(180deg);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  text-align: center;
+}
+
+.back h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.back p {
+  font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .card {
+    width: 250px;
+    height: 300px;
+  }
+
+  .front img {
+    height: 120px;
+  }
+}
+
+/*PARTE DE FORMULARIO*/
+body {
+    font-family: Arial, sans-serif;
+    color: #1F49E0;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #66eac9;
+    outline: none;
+}
+
+.section {
+    margin-top: 25px;
+}
+
+.section h3 {
+    margin-bottom: 10px;
+    color: #444;
+    border-bottom: 2px solid #0531f5;
+    padding-bottom: 5px;
+}
+
+button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 12px;
+  background: #0c61d1;
+
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+  background: #0c61d1;
+}
